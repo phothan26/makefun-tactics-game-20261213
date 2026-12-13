@@ -1,0 +1,1 @@
+{"description":"PAPAN PASANG — Wayang Tide Tactics, a turn-based tactics game on a tidal stage-board","license":"MIT","name":"makefun-tactics-game-20261213","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
